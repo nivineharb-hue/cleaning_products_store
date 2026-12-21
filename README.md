@@ -4,7 +4,7 @@ An end-to-end data analysis project for a cleaning products store: cleaning the 
 
 📄 **[Read the full Insights Report (PDF)](https://drive.google.com/file/d/1pTzN-OuHmFQtG9MVgirYFZMbWYj8VAUN/view?usp=sharing)**
 
-![Dashboard](Dashboard.GIF)
+
 
 ---
 
@@ -31,10 +31,6 @@ Analyze the store's **revenue** across five dimensions to understand where sales
 | Sales channels | Direct, Online, Retail |
 | Main columns | Distributor ID, Distributor Name, Country, Product Code, Product Name, Product Size, Sales Channel, Date Sold, Quantity, Unit Price, Revenue |
 
-**Raw data:**
-
-IMAGE [Raw data](images/raw_data.png)
-
 ---
 
 ## 🧹 Data Cleaning (Power Query)
@@ -53,7 +49,8 @@ IMAGE [Power Query](images/power_query.png)
 
 **KPIs:**
 
-IMAGE [KPIs](images/kpis.png)
+<img width="806" height="165" alt="Screenshot 2026-12-21 145524" src="https://github.com/user-attachments/assets/cfc70c0c-1c4a-4b0f-a58a-c621a7cb89db" />
+
 
 | Total Revenue | Units Sold | Transactions | AOV | Avg Selling Price |
 |---|---|---|---|---|
@@ -69,21 +66,21 @@ IMAGE [KPIs](images/kpis.png)
 
 1. **June–August is the peak period:** 76% of transactions and 83% of revenue. August alone brings 40% of revenue. However, 5 months have no data (Mar, May, Sep, Oct, Nov), so seasonality cannot be confirmed.
 2. **Online is the top channel** (46% of revenue), close to Retail (42%). Direct is the lowest (12%) with only 9 transactions.
+   
+<img width="394" height="263" alt="Screenshot 2026-12-21 145626" src="https://github.com/user-attachments/assets/ec8178fc-2c0b-417c-9f28-f80056843d59" />
 
-   IMAGE [Revenue vs Channels](images/channels.png)
-3. **Two products drive 44% of revenue:** Super Soft Bulk 2L ($20,938) and Detafast Stain Remover 800ml ($15,885). Pure Soft Detergent 500ml is the lowest ($2,646).
+4. **Two products drive 44% of revenue:** Super Soft Bulk 2L ($20,938) and Detafast Stain Remover 800ml ($15,885). Pure Soft Detergent 500ml is the lowest ($2,646).
 
-   IMAGE [Revenue vs Products](images/products.png)
+<img width="501" height="273" alt="Screenshot 2026-12-21 145644" src="https://github.com/user-attachments/assets/e0e914d9-940a-48b8-a93e-72a9aeeb3f88" />
+
 4. **Top 10 countries bring 30% of revenue**, while the Bottom 10 bring under 2%. Most countries (71 of 87) had only one transaction.
 
-   IMAGE [Revenue vs Country](images/countries.png)
+<img width="854" height="253" alt="Screenshot 2026-12-21 145554" src="https://github.com/user-attachments/assets/d083e59f-a2ac-4029-983e-285a8570944f" />
+
 5. **Each of the 107 distributors has exactly one transaction**, so there are no repeat purchases in the data.
 
 ---
 
-📄 For the full analysis of every chart, see the **[Insights Report (PDF)](Cleaning_Store_Insights_Report.pdf)**.
-
----
 
 ## ✅ Recommendations
 
@@ -92,16 +89,7 @@ IMAGE [KPIs](images/kpis.png)
 - Keep the large-size products (2L, 800ml, 1L) well stocked; review the weakest products.
 - Grow the number of transactions in the Top 10 countries; investigate low revenue in the Bottom 10.
 - Reach out to the top distributors to encourage repeat purchases.
-
----
-
-## 📁 Files
-
-| File | Description |
-|---|---|
-| [Cleaning_Store_Insights_Report.pdf](Cleaning_Store_Insights_Report.pdf) | Full insights report (each chart explained, with recommendations) |
-| [cleaning_store_products.xlsx](cleaning_store_products.xlsx) | Excel file: data, pivot tables and dashboard |
-
+  
 ---
 
 ## 🛠️ Tools
