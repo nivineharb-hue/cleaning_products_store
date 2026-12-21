@@ -4,6 +4,7 @@ An end-to-end data analysis project for a cleaning products store: cleaning the 
 
 📄 **[Read the full Insights Report (PDF)](https://drive.google.com/file/d/1pTzN-OuHmFQtG9MVgirYFZMbWYj8VAUN/view?usp=sharing)**
 
+<img width="1280" height="720" alt="gif dashboard" src="https://github.com/user-attachments/assets/46473462-111a-427d-a34f-7bed35e3471e" />
 
 
 ---
