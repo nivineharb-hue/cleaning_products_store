@@ -42,7 +42,8 @@ Analyze the store's **revenue** across five dimensions to understand where sales
 4. Added a **Month Name** column from Date Sold
 5. Calculated **Revenue = Quantity × Unit Price**
 
-IMAGE [Power Query](images/power_query.png)
+IMAGE [<img width="1718" height="863" alt="Screenshot 2026-12-23 104659" src="https://github.com/user-attachments/assets/d0389758-ecf0-499f-a9dc-8a073ac6cc72" />
+)
 
 ---
 
